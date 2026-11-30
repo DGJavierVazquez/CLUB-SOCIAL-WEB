@@ -130,3 +130,19 @@
 .copy-alias{border:1px solid #d5d2ca;background:transparent;padding:5px 8px;color:var(--red);font:800 8px var(--font);letter-spacing:.8px;cursor:pointer}
 @media(max-width:900px){.membership-options{grid-template-columns:1fr}.membership-card>p{min-height:0}}
 @media(max-width:650px){.membership-heading{display:grid;grid-template-columns:1fr;gap:25px}.membership-heading h2{font-size:66px}.membership-due{width:100%;min-height:120px}.membership-card{padding:24px 20px}.membership-card h3{font-size:31px}.membership-card-top img{width:125px}.transfer-data>div{gap:10px}.transfer-data dd{font-size:10px}.membership-button{font-size:8px}}
+
+/* Ajuste final del escudo principal en portada */
+.hero .hero-mark {
+  right: 16%;
+  width: clamp(150px, 14vw, 205px);
+}
+
+@media (max-width: 650px) {
+  .hero .hero-mark {
+    top: 7%;
+    right: 7%;
+    width: 58px;
+    transform: none;
+    opacity: .9;
+  }
+}
