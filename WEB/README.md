@@ -50,3 +50,8 @@ Usá JPG o JPEG y procurá que la imagen nueva tenga una proporción similar a l
 La sección ya está integrada en `index.html`, con estilos responsive en `styles.css` y las seis fotografías originales en `assets/seleccion/`. No hace falta pegar código manualmente: reemplazá la carpeta completa del sitio por esta versión y probala localmente.
 
 Para cambiar una de las seis fotos, reemplazá el archivo correspondiente dentro de `assets/seleccion/` conservando exactamente su nombre. La navegación incluye el enlace «ORGULLO NACIONAL».
+
+
+## Integración API — Temporada 2027
+La web consulta en modo lectura `https://club-social-rugby-api-2027.dg-javier-vazquez.workers.dev/api/content`.
+La agenda se actualiza desde la información publicada en el panel. Las tarjetas de categorías abren una ventana con los datos que estén cargados en la API. La web no contiene ni solicita el token de administración.

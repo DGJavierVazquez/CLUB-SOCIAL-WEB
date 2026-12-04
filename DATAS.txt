@@ -1,0 +1,13 @@
+Runtime variables and secrets
+
+dash.cloudflare.com
+--
+
+ PANEL ADMINISTRACIÓN 2027
+--
+PUBLISH_TOKEN
+clubsocialrugbylarioja1983
+
+
+Usuario: admin
+Contraseña: Social2027!

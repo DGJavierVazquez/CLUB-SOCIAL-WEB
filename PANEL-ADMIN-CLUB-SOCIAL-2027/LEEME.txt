@@ -1,0 +1,32 @@
+PANEL SOCIAL 2027 - FOTOGRAFIAS Y PUBLICACION SIN R2
+
+Esta version agrega a cada partido:
+- Fotografia destacada (se guarda localmente en uploads).
+- Enlace a la galeria completa de Google Drive.
+
+Tambien permite configurar la carpeta local de la web. Al publicar, copia escudos y fotografias a:
+- WEB/assets/img/clubes
+- WEB/assets/img/categorias
+- WEB/assets/img/partidos
+
+IMPORTANTE - CONSERVAR DATOS
+Esta distribucion no incluye la base de datos, los uploads ni el archivo del token, para evitar reemplazar datos mas recientes o compartir secretos.
+Antes de iniciar:
+1. Copiar social_2027.db desde la carpeta del panel que ya se utiliza.
+2. Copiar todo el contenido de uploads desde la carpeta anterior.
+3. Copiar publish_config.json desde la carpeta anterior (contiene el token privado; no compartirlo).
+4. Ejecutar INICIAR-PANEL.bat.
+
+CONFIGURAR LA WEB
+1. En el panel, abrir Publicar en la web.
+2. En Carpeta local de la web, indicar la ruta completa de la carpeta que contiene index.html.
+3. Guardar carpeta.
+4. Al publicar, el panel copia las imágenes a esa web local y envía los datos a la API.
+5. Abrir GitHub Desktop, revisar los archivos nuevos/modificados, hacer Commit y Push.
+6. Cloudflare Pages desplegará la web con los escudos y fotografías.
+
+La fecha de cada partido sigue dependiendo de la jornada. Para corregir la fecha de prueba 2026, editar la jornada correspondiente y asignarle la fecha real de la temporada 2027. No se inventa una fecha.
+
+Usuario inicial: admin
+Clave inicial: Social2027!
+Puerto local: 8766

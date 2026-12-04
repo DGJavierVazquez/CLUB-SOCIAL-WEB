@@ -1,0 +1,21 @@
+SOCIAL CLUB 2027 - MODIFICACIONES DE JORNADAS Y PARTIDOS
+
+NUEVA LOGICA
+- Una jornada puede contener varios partidos.
+- Cada partido define su propio bloque/equipo (por ejemplo: Juveniles o Plantel Superior).
+- Cada partido puede tener torneo, rival, condición, cancha, dirección, mapa y horario propios.
+- La fotografía destacada y el enlace a Drive son opcionales.
+- Para una categoría sin partido, registrar el estado "Libre". No hace falta inventar un rival.
+- Los resultados se cargan por partido desde "Editar resultado".
+
+ACTUALIZACION SIN PERDER DATOS
+1. Cerrar el panel.
+2. Hacer una copia de seguridad de social_2027.db y de la carpeta uploads.
+3. Extraer este ZIP sobre la carpeta existente PANEL-ADMIN-CLUB-SOCIAL-2027 y aceptar reemplazar app.py y static/app.js.
+4. NO borrar ni reemplazar social_2027.db, publish_config.json, web_config.json ni uploads.
+5. Iniciar con INICIAR-PANEL.bat.
+
+Al iniciar, el sistema agrega automáticamente las columnas nuevas "group_name" y "competition" a la base existente. No elimina ni modifica los registros anteriores.
+
+PUBLICACION
+Después de publicar desde el panel, revisar los cambios de imágenes en la carpeta WEB y hacer Commit + Push con GitHub Desktop.
