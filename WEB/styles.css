@@ -337,3 +337,23 @@ body.modal-open{overflow:hidden}
 .fixture-compact-meta{font-size:10px;color:#777b83}
 .fixture-compact-score{font:900 20px var(--display);color:var(--red);white-space:nowrap}
 @media(max-width:650px){.fixture-archive-result{gap:6px}.fixture-archive-result strong{font-size:10px}.fixture-archive-result b{font-size:23px}.fixture-entry-archive .fixture-entry-photo-link{height:170px}.fixture-entry-compact{grid-template-columns:1fr auto;gap:5px 8px}.fixture-compact-category,.fixture-compact-opponent,.fixture-compact-meta{grid-column:1}.fixture-compact-score{grid-column:2;grid-row:1/4;font-size:19px}}
+
+/* Corrección de distribución de cada partido en la agenda */
+.fixture-row-main{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);grid-template-areas:"social score opponent" "detail detail detail";align-items:center;gap:10px 16px;min-width:0;padding:8px 0 2px}
+.fixture-row-social{grid-area:social;flex-direction:row;align-items:center;gap:10px}
+.fixture-row-opponent{grid-area:opponent;flex-direction:row;align-items:center;gap:10px;justify-content:flex-end;text-align:right}
+.fixture-row-team-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.fixture-row-team-copy strong{font-size:13px;line-height:1.2;overflow-wrap:anywhere}
+.fixture-row-team-copy span{font-size:11px;line-height:1.3;color:#777b83}
+.fixture-row-main .fixture-row-score{grid-area:score;align-self:center;font-size:24px}
+.fixture-row-detail{grid-area:detail;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:5px 12px;min-width:0;text-align:center;color:#747780;font-size:11px;line-height:1.4}
+.fixture-row-detail small{font-size:inherit}
+.fixture-row-competition{color:var(--red);font-weight:800}
+@media(max-width:650px){
+.fixture-row-main{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:8px 7px}
+.fixture-row-social,.fixture-row-opponent{flex-direction:column;justify-content:center;text-align:center;gap:5px}
+.fixture-row-team-copy strong{font-size:11px}
+.fixture-row-team-copy span{font-size:10px}
+.fixture-row-main .fixture-row-score{font-size:19px}
+.fixture-row-detail{grid-column:1/-1;font-size:10px}
+}

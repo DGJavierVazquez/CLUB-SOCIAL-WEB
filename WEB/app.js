@@ -122,14 +122,22 @@ function renderMatchLine(match, clubById, categoryById, archive = false) {
   const score = played && socialScore !== '' && rivalScore !== ''
     ? `${escapeHTML(socialScore)} – ${escapeHTML(rivalScore)}`
     : (isFree ? 'LIBRE' : (played ? 'RESULTADO PENDIENTE' : 'VS'));
-  const label = [category, division].filter(Boolean).join(' · ');
+  const labelParts = [...new Set([category, division].filter(Boolean))];
+  const label = labelParts.join(' · ');
   const meta = [time, condition, venue].filter(Boolean).join(' · ');
   const competitionHtml = competition ? `<small class="fixture-row-competition">${escapeHTML(competition)}</small>` : '';
-  const row = `<div class="fixture-row-main" style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;">
-    <div class="fixture-row-team" style="display:flex;align-items:center;gap:10px;min-width:0;">${clubLogoMarkup(socialLogo, 'Club Social')}<div><strong>${escapeHTML(label)}</strong><span>CLUB SOCIAL</span></div></div>
-    <div class="fixture-row-detail" style="text-align:center;flex:1;min-width:110px;">${meta ? `<small>${escapeHTML(meta)}</small>` : ''}${competitionHtml}</div>
-    <div class="fixture-row-team fixture-row-opponent" style="display:flex;align-items:center;gap:10px;min-width:0;">${clubLogoMarkup(rivalLogo, opponent)}<div><strong>${escapeHTML(opponent)}</strong></div></div>
-    <strong class="fixture-row-score">${score}</strong></div>`;
+  const row = `<div class="fixture-row-main">
+    <div class="fixture-row-team fixture-row-social">
+      ${clubLogoMarkup(socialLogo, 'Club Social')}
+      <div class="fixture-row-team-copy"><strong>CLUB SOCIAL</strong><span>${escapeHTML(label)}</span></div>
+    </div>
+    <strong class="fixture-row-score">${score}</strong>
+    <div class="fixture-row-team fixture-row-opponent">
+      ${clubLogoMarkup(rivalLogo, opponent)}
+      <div class="fixture-row-team-copy"><strong>${escapeHTML(opponent)}</strong></div>
+    </div>
+    <div class="fixture-row-detail">${meta ? `<small>${escapeHTML(meta)}</small>` : ''}${competitionHtml}</div>
+  </div>`;
   if (archive && photo) {
     const result = `<div class="fixture-archive-result" style="display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;flex-wrap:wrap;">
       <div style="display:flex;align-items:center;gap:10px;min-width:0;">${clubLogoMarkup(socialLogo, 'Club Social')}<strong>CLUB SOCIAL</strong></div>
